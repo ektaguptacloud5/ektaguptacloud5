@@ -1,16 +1,16 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:232F3E,100:FF9900&height=220&section=header&text=Ekta%20Gupta&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=Cloud%20Support%20%7C%20Cloud%20Engineer%20%7C%20AWS&descSize=20&descAlignY=60" alt="Ekta Gupta banner" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:232F3E,50:FF9900,100:232F3E&height=280&section=header&text=EKTA%20GUPTA&fontSize=84&fontColor=ffffff&fontAlign=50&fontAlignY=40&stroke=FF9900&strokeWidth=3&animation=fadeIn&desc=Cloud%20Engineer%20%7C%20AWS&descSize=26&descAlignY=68&descAlign=50" alt="Ekta Gupta banner" width="100%"/>
 
 <a href="https://github.com/ektaguptacloud5">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=FF9900&center=true&vCenter=true&width=700&lines=3%2B+years+in+AWS+cloud+operations;Monitoring+%7C+Incident+Management+%7C+IAM;AWS+Solutions+Architect+Associate;Microsoft+Azure+Administrator+(AZ-104)" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=FF9900&center=true&vCenter=true&width=700&lines=Cloud+Engineer+%7C+AWS;3%2B+years+in+AWS+cloud+operations;Monitoring+%7C+Incident+Management+%7C+IAM;AWS+Solutions+Architect+Associate;Microsoft+Azure+Administrator+(AZ-104)" alt="Typing intro" />
 </a>
 
 <br/>
 
 ![AWS Certified](https://img.shields.io/badge/AWS-Solutions%20Architect%20Associate-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![Azure Certified](https://img.shields.io/badge/Azure-AZ--104%20Administrator-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Open to work](https://img.shields.io/badge/Open%20to-Cloud%20Support%20%26%20Cloud%20Engineer%20roles-2EA043?style=for-the-badge)
+![Open to work](https://img.shields.io/badge/Open%20to-Cloud%20Engineer%20roles-2EA043?style=for-the-badge)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ektaguptacloud5)
 [![Email](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ektaguptacloud5@gmail.com)
@@ -25,7 +25,7 @@ Cloud professional from **Kanpur, India** with **3+ years** of experience in clo
 
 I like building things that **detect problems early** and make incident response clear and repeatable: alarms, dashboards, runbooks and audit scripts.
 
-> 🎯 **Looking for:** Cloud Support Engineer and Cloud Engineer roles where I can work fully on cloud operations and grow in automation.
+> 🎯 **Looking for:** Cloud Engineer roles where I can work fully on cloud operations and grow in automation.
 
 ---
 
@@ -93,32 +93,25 @@ I like building things that **detect problems early** and make incident response
 ---
 
 ### 🐧 [Linux for Cloud Engineers](https://github.com/ektaguptacloud5/linux-for-cloud-engineers) *(in progress)*
-> My learning journal for the Linux skills that cloud support work needs: paths, files, permissions, logs and troubleshooting.
-
----
-
-## 💼 Experience
-
-| Role | Company | Period |
-|------|---------|--------|
-| **Desktop Support Engineer** | 300Plus Consulting Services (Remote) | Oct 2026 – Present |
-| **Cloud Analyst** | HCL Technologies, Lucknow | Jul 2023 – Oct 2026 |
-
-**At HCL:** monitored production AWS servers with CloudWatch, resolved server, network and performance incidents, handled ServiceNow incidents with SLA adherence, managed VM failures and disk requests, carried out backups and patching, supported disaster recovery, and reported on cloud cost optimisation.
+> My learning journal for the Linux skills that cloud engineering work needs: paths, files, permissions, logs and troubleshooting.
 
 ---
 
 ## 🌱 Currently
 
-- 🐧 Strengthening my **Linux** skills (practising in a `cloud-lab` folder and writing it up)
-- ☁️ Building more **AWS operations** projects and documenting them
-- 🎯 Looking for **Cloud Support / Cloud Engineer** roles
+- 🐧 Strengthening my **Linux** skills
+- ☁️ Building more **AWS operations** projects
+- 🎯 Searching for **Cloud Engineer** roles
 
 ---
 
 ## 📫 Let's Connect
 
 <div align="center">
+
+### 📍 Open to relocate across PAN India
+
+![Relocation](https://img.shields.io/badge/Open%20to%20Relocate-PAN%20India-FF9900?style=for-the-badge&logo=googlemaps&logoColor=white)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ektaguptacloud5-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ektaguptacloud5)
 [![Email](https://img.shields.io/badge/Email-ektaguptacloud5%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ektaguptacloud5@gmail.com)
