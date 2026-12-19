@@ -17,9 +17,18 @@
 
 ## 👩‍💻 About Me
 
-Cloud professional from **Kanpur, India** with **3+ years** of experience in cloud and infrastructure operations on **AWS**. I monitor production servers, resolve server, network and performance incidents, and handle backup, patching and disaster recovery.
+Cloud Support Engineer with **3+ years** of hands-on experience keeping **AWS** environments healthy, secure and cost-efficient. I'm the person who spots the problem before users do, finds the cause quickly and makes sure it doesn't come back.
 
-I like building things that **detect problems early** and make incident response clear and repeatable: alarms, dashboards, runbooks and audit scripts.
+### ⚡ What I do day to day
+
+- 📊 **Watch over cloud health:** track uptime, CPU, memory and storage with **CloudWatch**, and set up alarms that warn early
+- 🔎 **Investigate alerts:** dig into **EC2** performance dips and incidents, find the root cause and restore service fast
+- 🔐 **Control who gets access:** manage permissions with **AWS IAM** and **Okta**, following least-privilege
+- 💾 **Protect the systems:** backups, patching and disaster recovery for production servers
+- 💰 **Cut waste:** spot unused resources and suggest changes that lower cloud costs
+- 📝 **Keep things clear:** write runbooks, incident notes and clean escalations so the next person knows exactly what happened
+
+I enjoy turning messy alerts into clear dashboards, and repeated manual checks into reliable, documented processes.
 
 > 🎯 **Looking for:** Cloud Engineer roles where I can work fully on cloud operations and grow in automation.
 
