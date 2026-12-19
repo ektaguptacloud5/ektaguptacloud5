@@ -97,9 +97,6 @@ I enjoy turning messy alerts into clear dashboards, and repeated manual checks i
 
 ---
 
-### 🐧 [Linux for Cloud Engineers](https://github.com/ektaguptacloud5/linux-for-cloud-engineers) *(in progress)*
-> My learning journal for the Linux skills that cloud engineering work needs: paths, files, permissions, logs and troubleshooting.
-
 ---
 
 ## 🌱 Currently
