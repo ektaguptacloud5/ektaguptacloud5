@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Ekta Gupta 👋
 
-<!--
-**ektaguptacloud5/ektaguptacloud5** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Cloud Support / Cloud Engineer** with 3+ years of experience in AWS operations, monitoring and incident management.
 
-Here are some ideas to get you started:
+## What I work with
+- **Cloud:** AWS (EC2, S3, VPC, IAM, CloudWatch, CloudTrail, CloudFormation), Azure
+- **Monitoring and operations:** alarms, dashboards, incident handling, backup, patching, disaster recovery
+- **Tools:** Python (boto3), Linux, ServiceNow, Terraform and Docker (basics)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Certifications
+- AWS Certified Solutions Architect – Associate
+- Microsoft Certified: Azure Administrator Associate (AZ-104)
+
+## Projects
+- **AWS Cloud Operations and Automated Monitoring:** CloudFormation, CloudTrail alarms, S3 hardening, least-privilege IAM, boto3 audit scripts
+- **EC2 Monitoring and Alerting:** CloudWatch Agent, SNS alerts, SSM Run Command tests
+
+## Currently
+Strengthening my Linux skills and documenting what I learn.
+
+📫 Connect with me on [LinkedIn](your-linkedin-link)
