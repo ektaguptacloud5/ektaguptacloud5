@@ -1,107 +1,117 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Ekta Gupta, Cloud Engineer, AWS">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0b0f19"/>
-      <stop offset="0.6" stop-color="#131c2e"/>
-      <stop offset="1" stop-color="#1b2740"/>
-    </linearGradient>
-    <linearGradient id="og" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#FF9900"/>
-      <stop offset="1" stop-color="#FFC24D"/>
-    </linearGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1"/>
-    </pattern>
-    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="3" result="b"/>
-      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-  </defs>
+<div align="center">
 
-  <rect width="1200" height="300" fill="url(#bg)"/>
-  <rect width="1200" height="300" fill="url(#grid)"/>
+<img src="https://raw.githubusercontent.com/ektaguptacloud5/ektaguptacloud5/main/assets/banner.svg" alt="Ekta Gupta - Cloud Engineer | AWS" width="100%"/>
 
-  <g fill="#ffffff" fill-opacity="0.05">
-    <path d="M0 0c-14 0-18-18-4-22 0-14 20-20 29-8 8-14 30-10 31 6 14 0 18 24 0 24z" transform="translate(120,60) scale(1.6)">
-      <animateTransform attributeName="transform" type="translate" values="120,60;170,60;120,60" dur="18s" repeatCount="indefinite" additive="sum"/>
-    </path>
-    <path d="M0 0c-14 0-18-18-4-22 0-14 20-20 29-8 8-14 30-10 31 6 14 0 18 24 0 24z" transform="translate(560,250) scale(1.2)">
-      <animateTransform attributeName="transform" type="translate" values="0,0;-60,0;0,0" dur="22s" repeatCount="indefinite" additive="sum"/>
-    </path>
-  </g>
+<br/>
 
-  <rect x="60" y="78" width="6" height="150" rx="3" fill="url(#og)"/>
-  <text x="86" y="140" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="56" font-weight="800" fill="#ffffff" letter-spacing="3">EKTA GUPTA</text>
-  <text x="88" y="184" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="url(#og)" letter-spacing="1">Cloud Engineer  |  AWS</text>
-  <text x="88" y="218" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#9fb0c8" letter-spacing="1">Monitoring  •  IAM  •  CloudFormation  •  Azure</text>
+![AWS Certified](https://img.shields.io/badge/AWS-Solutions%20Architect%20Associate-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Azure Certified](https://img.shields.io/badge/Azure-AZ--104%20Administrator-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Open to work](https://img.shields.io/badge/Open%20to-Cloud%20Engineer%20roles-2EA043?style=for-the-badge)
 
-  <g>
-    <g fill="none" stroke="#FF9900" stroke-opacity="0.55" stroke-width="1.6" stroke-dasharray="5 6">
-      <path id="l1" d="M745 80 L835 135"><animate attributeName="stroke-dashoffset" values="0;-22" dur="1.2s" repeatCount="indefinite"/></path>
-      <path id="l2" d="M1055 80 L945 135"><animate attributeName="stroke-dashoffset" values="0;-22" dur="1.2s" repeatCount="indefinite"/></path>
-      <path id="l3" d="M1055 225 L945 175"><animate attributeName="stroke-dashoffset" values="0;-22" dur="1.2s" repeatCount="indefinite"/></path>
-      <path id="l4" d="M745 225 L835 175"><animate attributeName="stroke-dashoffset" values="0;-22" dur="1.2s" repeatCount="indefinite"/></path>
-    </g>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ektaguptacloud5)
+[![Email](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ektaguptacloud5@gmail.com)
 
-    <g fill="#FFC24D" filter="url(#glow)">
-      <circle r="4"><animateMotion dur="2.4s" repeatCount="indefinite"><mpath href="#l1"/></animateMotion></circle>
-      <circle r="4"><animateMotion dur="2.8s" repeatCount="indefinite"><mpath href="#l2"/></animateMotion></circle>
-      <circle r="4"><animateMotion dur="2.2s" repeatCount="indefinite"><mpath href="#l3"/></animateMotion></circle>
-      <circle r="4"><animateMotion dur="3s" repeatCount="indefinite"><mpath href="#l4"/></animateMotion></circle>
-    </g>
+</div>
 
-    <g filter="url(#glow)">
-      <path d="M800 200 C770 200 765 160 795 152 C795 120 840 105 862 128 C880 95 935 100 942 140 C975 138 990 188 955 200 Z" fill="#FF9900" fill-opacity="0.08" stroke="url(#og)" stroke-width="3" stroke-linejoin="round">
-        <animate attributeName="fill-opacity" values="0.06;0.16;0.06" dur="3s" repeatCount="indefinite"/>
-      </path>
-      <polyline points="820,172 848,172 861,150 877,193 892,166 906,172 932,172" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="260">
-        <animate attributeName="stroke-dashoffset" values="260;0;0;-260" keyTimes="0;0.45;0.8;1" dur="3.6s" repeatCount="indefinite"/>
-      </polyline>
-    </g>
+---
 
-    <g transform="translate(720,60)" stroke="#FF9900" stroke-width="2" fill="#0b0f19">
-      <rect x="-22" y="-20" width="44" height="12" rx="3"/>
-      <rect x="-22" y="-5" width="44" height="12" rx="3"/>
-      <rect x="-22" y="10" width="44" height="12" rx="3"/>
-      <g stroke="none" fill="#2EA043">
-        <circle cx="-14" cy="-14" r="2"><animate attributeName="opacity" values="1;0.2;1" dur="1.5s" repeatCount="indefinite"/></circle>
-        <circle cx="-14" cy="1" r="2"><animate attributeName="opacity" values="0.2;1;0.2" dur="1.5s" repeatCount="indefinite"/></circle>
-        <circle cx="-14" cy="16" r="2"><animate attributeName="opacity" values="1;0.2;1" dur="2s" repeatCount="indefinite"/></circle>
-      </g>
-    </g>
+## 👩‍💻 About Me
 
-    <g transform="translate(1080,62)">
-      <path d="M0 -24 L20 -16 V4 C20 17 9 24 0 29 C-9 24 -20 17 -20 4 V-16 Z" fill="#0b0f19" stroke="#FF9900" stroke-width="2.4">
-        <animate attributeName="stroke-opacity" values="1;0.45;1" dur="2.6s" repeatCount="indefinite"/>
-      </path>
-      <path d="M-8 2 L-2 8 L9 -6" fill="none" stroke="#2EA043" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-    </g>
+Cloud professional from **Kanpur, India** with **3+ years** of experience in cloud and infrastructure operations on **AWS**. I monitor production servers, resolve server, network and performance incidents, and handle backup, patching and disaster recovery.
 
-    <g transform="translate(1060,240)">
-      <g>
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="12s" repeatCount="indefinite"/>
-        <circle r="15" fill="none" stroke="#FF9900" stroke-width="9" stroke-dasharray="6.2 6.2"/>
-        <circle r="12" fill="#0b0f19" stroke="#FF9900" stroke-width="2.4"/>
-        <circle r="4" fill="#FF9900"/>
-      </g>
-    </g>
+I like building things that **detect problems early** and make incident response clear and repeatable: alarms, dashboards, runbooks and audit scripts.
 
-    <g transform="translate(720,240)">
-      <rect x="-26" y="-18" width="52" height="36" rx="5" fill="#0b0f19" stroke="#FF9900" stroke-width="2"/>
-      <rect x="-26" y="-18" width="52" height="8" rx="4" fill="#FF9900" fill-opacity="0.35"/>
-      <text x="-18" y="10" font-family="Consolas, Menlo, monospace" font-size="16" font-weight="700" fill="#2EA043">&gt;_</text>
-      <rect x="2" y="-1" width="8" height="2.5" fill="#ffffff">
-        <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
-      </rect>
-    </g>
-  </g>
+> 🎯 **Looking for:** Cloud Engineer roles where I can work fully on cloud operations and grow in automation.
 
-  <g fill="#ffffff">
-    <circle cx="640" cy="40" r="1.6"><animate attributeName="opacity" values="0.1;0.8;0.1" dur="3s" repeatCount="indefinite"/></circle>
-    <circle cx="1150" cy="150" r="1.6"><animate attributeName="opacity" values="0.8;0.1;0.8" dur="4s" repeatCount="indefinite"/></circle>
-    <circle cx="610" cy="270" r="1.6"><animate attributeName="opacity" values="0.1;0.8;0.1" dur="3.5s" repeatCount="indefinite"/></circle>
-    <circle cx="1120" cy="25" r="1.6"><animate attributeName="opacity" values="0.6;0.1;0.6" dur="2.5s" repeatCount="indefinite"/></circle>
-  </g>
+---
 
-  <rect x="0" y="296" width="1200" height="4" fill="url(#og)"/>
-</svg>
+## 🛠️ Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=aws,azure,linux,ubuntu,bash,python,git,github,githubactions,vscode&theme=dark" alt="Tech stack icons" />
+
+</div>
+
+| Area | What I work with |
+|------|------------------|
+| ☁️ **AWS** | EC2 · S3 · VPC · IAM · RDS · Lambda · Route 53 · ELB · Auto Scaling · EBS · CloudFront · CloudFormation |
+| 🔷 **Azure** | Virtual Machines · Blob Storage · VNet · Entra ID · Azure Monitor |
+| 📊 **Monitoring** | CloudWatch (metrics, alarms, dashboards, Agent) · CloudTrail · SNS · health checks |
+| 🔐 **Identity and Security** | AWS IAM · Okta · least privilege · access control |
+| 🌐 **Networking** | TCP/IP · DNS · DHCP · HTTP/HTTPS · VPN · Load Balancing · Security Groups · NACLs · Wireshark |
+| 🐧 **Systems** | Linux (Ubuntu, RHEL) · Windows Server · Active Directory · Intune · VMware |
+| 🎫 **ITSM** | ServiceNow · incident, change and service request handling · SLA adherence · L2/L3 escalation |
+| 🧩 **Also familiar with** | Python (boto3) · Terraform · Docker · CI/CD (basics) |
+
+---
+
+## 🏆 Certifications
+
+<div align="center">
+
+| Certification | Issuer | Issued | Expires | Credential ID | Verify |
+|:--------------|:------:|:------:|:-------:|:-------------:|:------:|
+| **AWS Certified Solutions Architect – Associate** | Amazon Web Services | Feb 2026 | Feb 2029 | `0edde9fecd9844009cde5b0045a139c9` | [![Verify](https://img.shields.io/badge/✔_Verify-FF9900?style=flat-square&logo=amazonaws&logoColor=white)](https://cp.certmetrics.com/amazon/en/public/verify/credential/0edde9fecd9844009cde5b0045a139c9) |
+| **Microsoft Certified: Azure Administrator Associate (AZ-104)** | Microsoft | Jun 2026 | Jun 2027 | `D45F437B6385D8FA` | [![Verify](https://img.shields.io/badge/✔_Verify-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)](https://learn.microsoft.com/en-us/users/kmektagupta-5513/credentials/d45f437b6385d8fa) |
+
+</div>
+
+---
+
+## 🚀 Featured Projects
+
+### 🔐 [AWS Cloud Operations and Automated Monitoring](https://github.com/ektaguptacloud5/aws-cloud-ops-monitoring)
+> Detect, investigate, verify and document: a complete cloud operations workflow on AWS.
+
+- ✅ **CloudFormation** stack with EC2 health alarms (CPU and status checks with auto-recovery)
+- ✅ **Hardened S3 bucket:** Block Public Access, encryption, versioning, TLS-only access
+- ✅ **Least-privilege IAM** roles limited to a single bucket prefix
+- ✅ **Multi-region CloudTrail** with log-file validation and **5 metric-filter alarms** (unauthorized API calls, root usage, IAM changes, S3 config changes, console login failures) alerting through SNS
+- ✅ **Python (boto3)** scripts for S3 security audits, EC2 health checks with dry-run auto-reboot and CloudTrail investigation reports, with **12 unit tests** and a GitHub Actions check
+- ✅ **Runbooks, an incident drill and an incident report template**
+
+`CloudFormation` `CloudTrail` `CloudWatch` `SNS` `IAM` `S3` `Python` `boto3` `GitHub Actions`
+
+---
+
+### 📈 [EC2 Monitoring and Alerting with CloudWatch and SNS](https://github.com/ektaguptacloud5/aws-cloudwatch-ec2-monitoring)
+> Memory and disk metrics that EC2 doesn't publish by default, with alerts that don't cry wolf.
+
+- ✅ **CloudFormation** stack that installs the **CloudWatch Agent** to publish disk and memory metrics
+- ✅ CPU, disk, memory and status-check **alarms with SNS email notifications**
+- ✅ **Multi-datapoint alarm evaluation** to reduce false alerts
+- ✅ **CloudWatch dashboard** with threshold lines
+- ✅ **SSM Run Command** scripts to generate CPU and disk load and test alerts, with no SSH and no open inbound ports
+
+`CloudWatch Agent` `SNS` `SSM` `CloudFormation` `EC2`
+
+---
+
+### 🐧 [Linux for Cloud Engineers](https://github.com/ektaguptacloud5/linux-for-cloud-engineers) *(in progress)*
+> My learning journal for the Linux skills that cloud engineering work needs: paths, files, permissions, logs and troubleshooting.
+
+---
+
+## 🌱 Currently
+
+- 🐧 Strengthening my **Linux** skills (practising in a `cloud-lab` folder and writing it up)
+- ☁️ Building more **AWS operations** projects and documenting them
+- 🎯 Preparing for **Cloud Engineer** roles
+
+---
+
+## 📫 Let's Connect
+
+<div align="center">
+
+### 📍 Open to relocate across PAN India
+
+![Relocation](https://img.shields.io/badge/Open%20to%20Relocate-PAN%20India-FF9900?style=for-the-badge&logo=googlemaps&logoColor=white)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ektaguptacloud5-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ektaguptacloud5)
+[![Email](https://img.shields.io/badge/Email-ektaguptacloud5%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ektaguptacloud5@gmail.com)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF9900,100:0b0f19&height=100&section=footer" width="100%" alt="footer"/>
+
+</div>
