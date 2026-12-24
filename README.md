@@ -84,7 +84,7 @@ I enjoy turning messy alerts into clear dashboards, and repeated manual checks i
 
 ---
 
-### 📈 [EC2 Monitoring and Alerting with CloudWatch and SNS](https://github.com/ektaguptacloud5/aws-cloudwatch-ec2-monitoring)
+### 📈 [EC2 Monitoring and Alerting with CloudWatch and SNS](https://github.com/ektaguptacloud5/ec2-cloudwatch-monitoring)
 > Memory and disk metrics that EC2 doesn't publish by default, with alerts that don't cry wolf.
 
 - ✅ **CloudFormation** stack that installs the **CloudWatch Agent** to publish disk and memory metrics
